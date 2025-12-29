@@ -1,0 +1,293 @@
+/* =========================
+   GOOGLE FONT
+========================= */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* =========================
+   ROOT VARIABLES
+========================= */
+:root {
+  --cs-primary-blue: #0f1f3d;
+  --cs-primary-teal: #2f8f98;
+  --cs-accent: #f59e0b;
+
+  --cs-dark: #1e293b;
+  --cs-darker: #0b1220;
+  --cs-light: #f8fafc;
+  --cs-gray: #64748b;
+  --cs-gray-light: #e2e8f0;
+  --cs-white: #ffffff;
+
+  --cs-font: "Poppins", sans-serif;
+}
+
+/* =========================
+   RESET
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--cs-font);
+  background: var(--cs-light);
+  color: var(--cs-dark);
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* =========================
+   HEADER / NAVBAR
+========================= */
+.cs-header {
+  background: var(--cs-darker);
+  padding: 14px 0;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+.cs-navbar {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cs-logo img {
+  height: 42px;
+  filter: brightness(0) invert(1); /* makes dark logo white */
+}
+
+.cs-nav-links {
+  display: flex;
+  gap: 28px;
+}
+
+.cs-nav-links a {
+  color: var(--cs-white);
+  font-weight: 500;
+  position: relative;
+}
+
+.cs-nav-links a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0;
+  height: 2px;
+  background: var(--cs-primary-teal);
+  transition: 0.3s;
+}
+
+.cs-nav-links a:hover::after {
+  width: 100%;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+.cs-btn {
+  padding: 10px 22px;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: 0.3s;
+  display: inline-block;
+}
+
+.cs-btn-primary {
+  background: var(--cs-primary-teal);
+  color: var(--cs-white);
+}
+
+.cs-btn-primary:hover {
+  background: var(--cs-primary-blue);
+}
+
+.cs-btn-outline {
+  border: 2px solid var(--cs-primary-teal);
+  color: var(--cs-primary-teal);
+}
+
+.cs-btn-outline:hover {
+  background: var(--cs-primary-teal);
+  color: var(--cs-white);
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+.cs-hero {
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #0f1f3d, #102a44);
+  color: var(--cs-white);
+}
+
+.cs-hero-content {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.cs-hero-title {
+  font-size: 42px;
+  font-weight: 700;
+}
+
+.cs-hero-title span {
+  color: var(--cs-primary-teal);
+}
+
+.cs-hero-text {
+  margin: 20px 0;
+  color: #cbd5f5;
+}
+
+/* =========================
+   SECTION COMMON
+========================= */
+.cs-section {
+  padding: 70px 20px;
+}
+
+.cs-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.cs-section-title {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.cs-section-title h2 {
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.cs-section-title p {
+  color: var(--cs-gray);
+  margin-top: 10px;
+}
+
+/* =========================
+   SERVICES
+========================= */
+.cs-services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+.cs-service-card {
+  background: var(--cs-white);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+  transition: 0.3s;
+}
+
+.cs-service-card:hover {
+  transform: translateY(-8px);
+}
+
+.cs-service-icon {
+  font-size: 36px;
+  color: var(--cs-primary-teal);
+  margin-bottom: 15px;
+}
+
+/* =========================
+   SOCIAL ICONS
+========================= */
+.cs-social {
+  display: flex;
+  gap: 14px;
+}
+
+.cs-social-link {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--cs-white);
+  transition: 0.3s;
+}
+
+.cs-social-link:hover {
+  background: var(--cs-primary-teal);
+  transform: translateY(-4px);
+}
+
+/* =========================
+   FOOTER
+========================= */
+.cs-footer {
+  background: var(--cs-darker);
+  color: #cbd5e1;
+  padding: 60px 20px 20px;
+}
+
+.cs-footer-grid {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+}
+
+.cs-footer h4 {
+  color: var(--cs-white);
+  margin-bottom: 15px;
+}
+
+.cs-footer a {
+  color: #cbd5e1;
+  font-size: 14px;
+}
+
+.cs-footer a:hover {
+  color: var(--cs-primary-teal);
+}
+
+.cs-footer-bottom {
+  text-align: center;
+  padding-top: 20px;
+  margin-top: 40px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  font-size: 14px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 900px) {
+  .cs-hero-content {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .cs-nav-links {
+    display: none;
+  }
+}
